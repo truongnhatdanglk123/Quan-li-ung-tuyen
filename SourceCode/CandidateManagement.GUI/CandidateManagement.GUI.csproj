@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>CandidateManagement.GUI</RootNamespace>
+    <AssemblyName>QuanLyUngTuyen</AssemblyName>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CandidateManagement.BUS\CandidateManagement.BUS.csproj" />
+    <ProjectReference Include="..\CandidateManagement.DAL\CandidateManagement.DAL.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Forms\frmUngTuyen.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmTimUngVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Forms\frmQuanLyViecLam.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="appsettings.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

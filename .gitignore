@@ -1,0 +1,11 @@
+# .NET / Visual Studio build & user artifacts
+**/bin/
+**/obj/
+**/.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.zip
+~$*.docx
